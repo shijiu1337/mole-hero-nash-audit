@@ -45,6 +45,14 @@ ALL VERIFICATION CHECKS PASSED.
 - **Opening 32, Turn 18 — Cross-arm aligned comparison (Point vs. Oracle):** aligns column order and RNG so only hidden pet stats differ, yielding `max|ΔM| = 0.0009305` (`34.7×` smaller, confined to `0%`-weight summon columns) with identical strategies.
 - **`Phase B` CPU Latency (`n = 6,950`):** median decision time drops `29.2%` (`2.337 s → 1.654 s`), p95 drops `3.123 s → 2.213 s`, with `0` timeouts under the `18 s` search cutoff.
 
+## Acknowledgment & AI-Assistance Disclosure
+
+This independent study and its verification artifacts were produced by human author **Ziming Liu** (who takes full responsibility for the work) with substantial technical and writing assistance from AI models:
+
+- **OpenAI Codex / GPT** — software implementation, experimental and audit scripts (`verify_audit.py` and data pipelines), receipt and literature verification, title and research-question refinement, and pre-submission technical review (including abstract condensation and adopted phrasing revisions).
+- **Google Gemini** — drafting and revising the manuscript text and tables, bibliography organization, plotting scripts for Figs. 1–3, and workflow assistance.
+- **Anthropic Claude** — earlier system design review, experimental protocol review, and technical feedback.
+
 ## Citation
 
 ```bibtex
